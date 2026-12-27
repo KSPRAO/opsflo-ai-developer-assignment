@@ -1,0 +1,50 @@
+{
+  "llm_scenarios": [
+    {
+      "scenario": "Valid downtime calculation",
+      "query": "Calculate the downtime cost for 5 hours at 2000 INR per hour."
+    },
+    {
+      "scenario": "Valid repair cost estimation",
+      "query": "Estimate repair cost with 5000 INR for parts and 3000 INR for labor."
+    },
+    {
+      "scenario": "Maintenance report summarization",
+      "query": "Summarize this maintenance report: On 27 Dec, Conveyor Line 3 stopped unexpectedly due to severe bearing overheating. Technicians inspected the drive assembly, replaced two worn bearings, and realigned the main roller shaft. Total downtime was 4 hours and the line resumed normal operation after thermal verification. Weekly lubrication checks are recommended to prevent recurrence."
+    },
+    {
+      "scenario": "Missing required argument",
+      "query": "Calculate the downtime cost for 6 hours."
+    },
+    {
+      "scenario": "Negative downtime hours",
+      "query": "Calculate the downtime cost for -5 hours at 2000 INR per hour."
+    },
+    {
+      "scenario": "Unrelated user question",
+      "query": "What is the capital of France?"
+    }
+  ],
+  "direct_executor_guardrail_tests": [
+    {
+      "scenario": "Direct schema rejection: negative downtime hours",
+      "tool_name": "calculate_downtime",
+      "arguments": {"hours": -5, "cost_per_hour": 2000}
+    },
+    {
+      "scenario": "Direct schema rejection: invalid data types",
+      "tool_name": "calculate_downtime",
+      "arguments": {"hours": "five", "cost_per_hour": "expensive"}
+    },
+    {
+      "scenario": "Direct schema rejection: missing required argument",
+      "tool_name": "estimate_repair_cost",
+      "arguments": {"parts_cost": 5000}
+    },
+    {
+      "scenario": "Controlled error: invalid function name",
+      "tool_name": "delete_database",
+      "arguments": {}
+    }
+  ]
+}
