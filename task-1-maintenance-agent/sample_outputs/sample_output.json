@@ -1,0 +1,132 @@
+{
+  "total_inputs": 7,
+  "run_results": [
+    {
+      "input": "Motor wiring is damaged and sparks are visible.",
+      "status": "stored",
+      "output": {
+        "id": 1,
+        "complaint": "Motor wiring is damaged and sparks are visible.",
+        "category": "Electrical",
+        "priority": "High",
+        "reason": "The complaint explicitly mentions damaged motor wiring and visible sparks, indicating an electrical fault that poses a safety hazard and likely stops equipment operation.",
+        "created_at": "2026-12-27T13:42:57.611782+00:00"
+      }
+    },
+    {
+      "input": "Conveyor belt is making unusual grinding noises.",
+      "status": "stored",
+      "output": {
+        "id": 2,
+        "complaint": "Conveyor belt is making unusual grinding noises.",
+        "category": "Mechanical",
+        "priority": "Medium",
+        "reason": "The complaint describes unusual grinding noises from a conveyor belt, indicating a mechanical issue that may affect performance and should be addressed promptly.",
+        "created_at": "2026-12-27T13:42:58.158336+00:00"
+      }
+    },
+    {
+      "input": "Temperature sensor is not responding or displaying readings.",
+      "status": "stored",
+      "output": {
+        "id": 3,
+        "complaint": "Temperature sensor is not responding or displaying readings.",
+        "category": "Sensor",
+        "priority": "Medium",
+        "reason": "The complaint specifies a temperature sensor failure to provide readings, indicating a sensor issue that may affect process control but does not yet pose an immediate safety hazard.",
+        "created_at": "2026-12-27T13:42:58.732840+00:00"
+      }
+    },
+    {
+      "input": "Machine has suddenly stopped due to severe overheating.",
+      "status": "stored",
+      "output": {
+        "id": 4,
+        "complaint": "Machine has suddenly stopped due to severe overheating.",
+        "category": "Mechanical",
+        "priority": "High",
+        "reason": "The machine stopped abruptly because it overheated, indicating a critical fault that halted operation and requires immediate attention.",
+        "created_at": "2026-12-27T13:42:59.256179+00:00"
+      }
+    },
+    {
+      "input": "Minor rattling sound on the outer guard panel during idle run.",
+      "status": "stored",
+      "output": {
+        "id": 5,
+        "complaint": "Minor rattling sound on the outer guard panel during idle run.",
+        "category": "Mechanical",
+        "priority": "Low",
+        "reason": "A minor rattling noise from the outer guard panel while the machine is idle indicates a low\u2011severity mechanical issue that does not affect operation or safety.",
+        "created_at": "2026-12-27T13:42:59.907617+00:00"
+      }
+    },
+    {
+      "input": "Something is wrong with the machine.",
+      "status": "stored",
+      "output": {
+        "id": 6,
+        "complaint": "Something is wrong with the machine.",
+        "category": "Unknown",
+        "priority": "Low",
+        "reason": "The complaint provides no specific details about the fault type or impact, making it impossible to identify a subsystem or urgency.",
+        "created_at": "2026-12-27T13:43:00.486481+00:00"
+      }
+    },
+    {
+      "input": "   ",
+      "status": "rejected",
+      "error": "Complaint cannot be empty."
+    }
+  ],
+  "stored_database_rows": [
+    {
+      "id": 1,
+      "complaint": "Motor wiring is damaged and sparks are visible.",
+      "category": "Electrical",
+      "priority": "High",
+      "reason": "The complaint explicitly mentions damaged motor wiring and visible sparks, indicating an electrical fault that poses a safety hazard and likely stops equipment operation.",
+      "created_at": "2026-12-27T13:42:57.611782+00:00"
+    },
+    {
+      "id": 2,
+      "complaint": "Conveyor belt is making unusual grinding noises.",
+      "category": "Mechanical",
+      "priority": "Medium",
+      "reason": "The complaint describes unusual grinding noises from a conveyor belt, indicating a mechanical issue that may affect performance and should be addressed promptly.",
+      "created_at": "2026-12-27T13:42:58.158336+00:00"
+    },
+    {
+      "id": 3,
+      "complaint": "Temperature sensor is not responding or displaying readings.",
+      "category": "Sensor",
+      "priority": "Medium",
+      "reason": "The complaint specifies a temperature sensor failure to provide readings, indicating a sensor issue that may affect process control but does not yet pose an immediate safety hazard.",
+      "created_at": "2026-12-27T13:42:58.732840+00:00"
+    },
+    {
+      "id": 4,
+      "complaint": "Machine has suddenly stopped due to severe overheating.",
+      "category": "Mechanical",
+      "priority": "High",
+      "reason": "The machine stopped abruptly because it overheated, indicating a critical fault that halted operation and requires immediate attention.",
+      "created_at": "2026-12-27T13:42:59.256179+00:00"
+    },
+    {
+      "id": 5,
+      "complaint": "Minor rattling sound on the outer guard panel during idle run.",
+      "category": "Mechanical",
+      "priority": "Low",
+      "reason": "A minor rattling noise from the outer guard panel while the machine is idle indicates a low\u2011severity mechanical issue that does not affect operation or safety.",
+      "created_at": "2026-12-27T13:42:59.907617+00:00"
+    },
+    {
+      "id": 6,
+      "complaint": "Something is wrong with the machine.",
+      "category": "Unknown",
+      "priority": "Low",
+      "reason": "The complaint provides no specific details about the fault type or impact, making it impossible to identify a subsystem or urgency.",
+      "created_at": "2026-12-27T13:43:00.486481+00:00"
+    }
+  ]
+}
